@@ -1,0 +1,301 @@
+Vehicle,Fuel,Arrival_Time,Arrival_Min,Service_Min,Status,Pool,Waiting_Ahead,All_Pumps_Busy,Service_Used,Service_Filled,Pump,Start_Min,Wait_Min,End_Min
+Bike,Petrol,08:01,1,2.0,Served,Petrol,0,No,2.0,,1,1,0,3.0
+Car,Petrol,08:01,1,6.5,Served,Petrol,0,No,6.5,,2,1,0,7.5
+Rickshaw,Petrol,08:01,1,6.0,Served,Petrol,0,No,6.0,,3,1,0,7.0
+Bike,Petrol,08:02,2,2.0,Served,Petrol,0,Yes,2.0,,1,3.0,1.0,5.0
+Rickshaw,Petrol,08:02,2,4.8,Served,Petrol,1,Yes,4.8,,1,5.0,3.0,9.8
+Bike,Petrol,08:03,3,3.2,Served,Petrol,1,Yes,3.2,,3,7.0,4.0,10.2
+Bike,Petrol,08:03,3,1.7,Served,Petrol,2,Yes,1.7,,2,7.5,4.5,9.2
+Bike,Petrol,08:04,4,2.6,Served,Petrol,3,Yes,2.6,,2,9.2,5.2,11.8
+Car,Petrol,08:05,5,4.0,Served,Petrol,3,Yes,4.0,,1,9.8,4.8,13.8
+Car,High Octane,08:05,5,7.1,Served,High Octane,0,No,7.1,,1,5,0,12.1
+Rickshaw,Petrol,08:07,7,4.3,Served,Petrol,3,Yes,4.3,,3,10.2,3.2,14.5
+Bike,Petrol,08:07,7,3.0,Served,Petrol,4,Yes,3.0,,2,11.8,4.8,14.8
+Bike,Petrol,08:07,7,2.2,Served,Petrol,5,Yes,2.2,,1,13.8,6.8,16.0
+Rickshaw,Petrol,08:09,9,4.6,Served,Petrol,5,Yes,4.6,,3,14.5,5.5,19.1
+Car,Petrol,08:09,9,4.0,Served,Petrol,6,Yes,4.0,,2,14.8,5.8,18.8
+Rickshaw,Petrol,08:16,16,6.3,Served,Petrol,0,No,6.3,,1,16,0,22.3
+Bike,Petrol,08:16,16,2.0,Served,Petrol,0,Yes,2.0,,2,18.8,2.8,20.8
+Car,Petrol,08:17,17,8.5,Served,Petrol,1,Yes,8.5,,3,19.1,2.1,27.6
+Car,High Octane,08:18,18,6.8,Served,High Octane,0,No,6.8,,1,18,0,24.8
+Car,Petrol,08:21,21,5.0,Served,Petrol,0,No,5.0,,2,21,0,26.0
+Car,Petrol,08:22,22,4.6,Served,Petrol,0,Yes,4.6,,1,22.3,0.3,26.9
+Car,Petrol,08:22,22,4.3,Served,Petrol,1,Yes,4.3,,2,26.0,4.0,30.3
+Car,Petrol,08:22,22,6.0,Served,Petrol,2,Yes,6.0,,1,26.9,4.9,32.9
+Bike,Petrol,08:24,24,3.5,Served,Petrol,2,Yes,3.5,,3,27.6,3.6,31.1
+Bike,Petrol,08:24,24,1.5,Served,Petrol,3,Yes,1.5,,2,30.3,6.3,31.8
+Bike,Petrol,08:25,25,2.6,Served,Petrol,4,Yes,2.6,,3,31.1,6.1,33.7
+Rickshaw,Petrol,08:26,26,4.1,Served,Petrol,4,Yes,4.1,,2,31.8,5.8,35.9
+Car,Petrol,08:28,28,10.0,Served,Petrol,3,Yes,10.0,,1,32.9,4.9,42.9
+Bike,Petrol,08:28,28,3.5,Served,Petrol,4,Yes,3.5,,3,33.7,5.7,37.2
+Bike,Petrol,08:34,34,4.5,Served,Petrol,0,Yes,4.5,,2,35.9,1.9,40.4
+Rickshaw,Petrol,08:34,34,5.5,Served,Petrol,1,Yes,5.5,,3,37.2,3.2,42.7
+Car,Petrol,08:35,35,5.3,Served,Petrol,2,Yes,5.3,,2,40.4,5.4,45.7
+Bike,Petrol,08:35,35,,Left - Long Queue,Petrol,3,Yes,,,,,,
+Bike,Petrol,08:39,39,1.3,Served,Petrol,1,Yes,1.3,,3,42.7,3.7,44.0
+Bike,Petrol,08:39,39,2.5,Served,Petrol,2,Yes,2.5,,1,42.9,3.9,45.4
+Bike,Petrol,08:40,40,,Left - Long Queue,Petrol,3,Yes,,,,,,
+Bike,Petrol,08:40,40,2.1,Served,Petrol,3,Yes,2.1,,3,44.0,4.0,46.1
+Rickshaw,Petrol,08:42,42,6.0,Served,Petrol,3,Yes,6.0,,1,45.4,3.4,51.4
+Bike,Petrol,08:42,42,1.0,Served,Petrol,4,Yes,1.0,,2,45.7,3.7,46.7
+Bike,Petrol,08:42,42,2.7,Served,Petrol,5,Yes,2.7,,3,46.1,4.1,48.8
+Bike,Petrol,08:43,43,2.4,Served,Petrol,4,Yes,2.4,,2,46.7,3.7,49.1
+Rickshaw,Petrol,08:44,44,4.5,Served,Petrol,4,Yes,4.5,,3,48.8,4.8,53.3
+Car,Petrol,08:44,44,15.0,Served,Petrol,5,Yes,15.0,,2,49.1,5.1,64.1
+Car,Petrol,08:46,46,4.1,Served,Petrol,4,Yes,4.1,,1,51.4,5.4,55.5
+Rickshaw,Petrol,08:46,46,6.0,Served,Petrol,5,Yes,6.0,,3,53.3,7.3,59.3
+,Petrol,08:47,47,2.0,Served,Petrol,4,Yes,2.0,,1,55.5,8.5,57.5
+Bike,Petrol,08:49,49,3.0,Served,Petrol,4,Yes,3.0,,1,57.5,8.5,60.5
+Bike,Petrol,08:50,50,2.5,Served,Petrol,4,Yes,2.5,,3,59.3,9.3,61.8
+Rickshaw,Petrol,08:50,50,5.0,Served,Petrol,5,Yes,5.0,,1,60.5,10.5,65.5
+Rickshaw,Petrol,08:52,52,7.5,Served,Petrol,5,Yes,7.5,,3,61.8,9.8,69.3
+Car,Petrol,08:52,52,5.0,Served,Petrol,6,Yes,5.0,,2,64.1,12.1,69.1
+Rickshaw,Petrol,08:53,53,9.6,Served,Petrol,7,Yes,9.6,,1,65.5,12.5,75.1
+Bike,Petrol,08:54,54,4.0,Served,Petrol,7,Yes,4.0,,2,69.1,15.1,73.1
+Rickshaw,Petrol,08:56,56,6.0,Served,Petrol,7,Yes,6.0,,3,69.3,13.3,75.3
+Bike,Petrol,08:57,57,3.0,Served,Petrol,8,Yes,3.0,,2,73.1,16.1,76.1
+Car,Petrol,08:57,57,4.0,Served,Petrol,9,Yes,4.0,,1,75.1,18.1,79.1
+Rickshaw,Petrol,08:58,58,5.1,Served,Petrol,9,Yes,5.1,,3,75.3,17.3,80.4
+Rickshaw,Petrol,08:59,59,5.3,Served,Petrol,10,Yes,5.3,,2,76.1,17.1,81.4
+Bike,Petrol,09:01,61,3.0,Served,Petrol,9,Yes,3.0,,1,79.1,18.1,82.1
+Bike,Petrol,09:01,61,2.0,Served,Petrol,10,Yes,2.0,,3,80.4,19.4,82.4
+Bike,Petrol,09:03,63,1.7,Served,Petrol,10,Yes,1.7,,2,81.4,18.4,83.1
+Rickshaw,Petrol,09:03,63,4.4,Served,Petrol,11,Yes,4.4,,1,82.1,19.1,86.5
+Rickshaw,Petrol,09:03,63,5.1,Served,Petrol,12,Yes,5.1,,3,82.4,19.4,87.5
+Bike,Petrol,09:04,64,4.2,Served,Petrol,13,Yes,4.2,,2,83.1,19.1,87.3
+Bike,Petrol,09:05,65,1.6,Served,Petrol,13,Yes,1.6,,1,86.5,21.5,88.1
+Bike,Petrol,09:06,66,2.5,Served,Petrol,13,Yes,2.5,,2,87.3,21.3,89.8
+Car,High Octane,09:06,66,15.5,Served,High Octane,0,No,15.5,,1,66,0,81.5
+Rickshaw,Petrol,09:08,68,5.0,Served,Petrol,14,Yes,5.0,,3,87.5,19.5,92.5
+Bike,Petrol,09:09,69,3.1,Served,Petrol,15,Yes,3.1,,1,88.1,19.1,91.2
+Bike,Petrol,09:10,70,3.6,Served,Petrol,14,Yes,3.6,,2,89.8,19.8,93.4
+Bike,Petrol,09:11,71,1.5,Served,Petrol,15,Yes,1.5,,1,91.2,20.2,92.7
+Bike,Petrol,09:11,71,0.5,Served,Petrol,16,Yes,0.5,,3,92.5,21.5,93.0
+Rickshaw,Petrol,09:12,72,4.5,Served,Petrol,17,Yes,4.5,,1,92.7,20.7,97.2
+Car,Petrol,09:12,72,6.5,Served,Petrol,18,Yes,6.5,,3,93.0,21.0,99.5
+Car,Petrol,09:13,73,5.5,Served,Petrol,19,Yes,5.5,,2,93.4,20.4,98.9
+Rickshaw,Petrol,09:16,76,4.0,Served,Petrol,17,Yes,4.0,,1,97.2,21.2,101.2
+Bike,Petrol,09:24,84,3.6,Served,Petrol,11,Yes,3.6,,2,98.9,14.9,102.5
+Bike,Petrol,09:24,84,2.0,Served,Petrol,12,Yes,2.0,,3,99.5,15.5,101.5
+Bike,Petrol,09:25,85,2.1,Served,Petrol,13,Yes,2.1,,1,101.2,16.2,103.3
+Car,Petrol,09:25,85,2.6,Served,Petrol,14,Yes,2.6,,3,101.5,16.5,104.1
+Rickshaw,Petrol,09:28,88,6.5,Served,Petrol,12,Yes,6.5,,2,102.5,14.5,109.0
+Car,Petrol,09:30,90,5.0,Served,Petrol,11,Yes,5.0,,1,103.3,13.3,108.3
+Bike,Petrol,09:30,90,2.5,Served,Petrol,12,Yes,2.5,,3,104.1,14.1,106.6
+Car,High Octane,09:31,91,6.0,Served,High Octane,0,No,6.0,,1,91,0,97.0
+Bike,Petrol,09:34,94,3.3,Served,Petrol,8,Yes,3.3,,3,106.6,12.6,109.9
+Bike,Petrol,09:36,96,1.5,Served,Petrol,9,Yes,1.5,,1,108.3,12.3,109.8
+Bike,Petrol,09:41,101,2.7,Served,Petrol,7,Yes,2.7,,2,109.0,8.0,111.7
+Rickshaw,Petrol,09:41,101,4.0,Served,Petrol,8,Yes,4.0,,1,109.8,8.8,113.8
+Rickshaw,Petrol,09:41,101,4.4,Served,Petrol,9,Yes,4.4,,3,109.9,8.9,114.3
+Car,Petrol,09:41,101,,Left - Long Queue,Petrol,10,Yes,,,,,,
+Rickshaw,Petrol,09:41,101,4.8,Served,Petrol,10,Yes,4.8,,2,111.7,10.7,116.5
+Car,Petrol,09:43,103,5.0,Served,Petrol,8,Yes,5.0,,1,113.8,10.8,118.8
+Bike,Petrol,09:43,103,2.2,Served,Petrol,9,Yes,2.2,,3,114.3,11.3,116.5
+Rickshaw,Petrol,09:44,104,5.5,Served,Petrol,9,Yes,5.5,,2,116.5,12.5,122.0
+Rickshaw,Petrol,09:45,105,11.0,Served,Petrol,9,Yes,11.0,,3,116.5,11.5,127.5
+Bike,Petrol,09:45,105,3.5,Served,Petrol,10,Yes,3.5,,1,118.8,13.8,122.3
+Car,Petrol,09:45,105,4.5,Served,Petrol,11,Yes,4.5,,2,122.0,17.0,126.5
+Bike,Petrol,09:46,106,1.0,Served,Petrol,12,Yes,1.0,,1,122.3,16.3,123.3
+Car,Petrol,09:46,106,6.0,Served,Petrol,13,Yes,6.0,,1,123.3,17.3,129.3
+Bike,Petrol,09:46,106,2.0,Served,Petrol,14,Yes,2.0,,2,126.5,20.5,128.5
+Bike,Petrol,09:47,107,1.5,Served,Petrol,14,Yes,1.5,,3,127.5,20.5,129.0
+Bike,Petrol,09:47,107,3.5,Served,Petrol,15,Yes,3.5,,2,128.5,21.5,132.0
+Bike,Petrol,09:48,108,,Left - Long Queue,Petrol,16,Yes,,,,,,
+Car,Petrol,09:48,108,6.0,Served,Petrol,16,Yes,6.0,,3,129.0,21.0,135.0
+Car,Petrol,09:49,109,5.43,Served,Petrol,15,Yes,5.43,,1,129.3,20.3,134.73
+Car,Petrol,09:55,115,4.5,Served,Petrol,11,Yes,4.5,,2,132.0,17.0,136.5
+Rickshaw,Petrol,09:56,116,6.0,Served,Petrol,12,Yes,6.0,,1,134.73,18.73,140.73
+Car,Petrol,09:56,116,10.5,Served,Petrol,13,Yes,10.5,,3,135.0,19.0,145.5
+Bike,Petrol,09:58,118,2.2,Served,Petrol,12,Yes,2.2,,2,136.5,18.5,138.7
+Car,Petrol,10:10,130,6.5,Served,Petrol,4,Yes,6.5,,2,138.7,8.7,145.2
+Bike,Petrol,10:10,130,2.0,Served,Petrol,5,Yes,2.0,,1,140.73,10.73,142.73
+Car,Petrol,10:11,131,6.5,Served,Petrol,6,Yes,6.5,,1,142.73,11.73,149.23
+Car,Petrol,10:14,134,,Served,Petrol,6,Yes,5.74,Yes,2,145.2,11.2,150.94
+Car,High Octane,10:15,135,4.9,Served,High Octane,0,No,4.9,,1,135,0,139.9
+Bike,Petrol,10:15,135,2.1,Served,Petrol,5,Yes,2.1,,3,145.5,10.5,147.6
+Bike,Petrol,10:17,137,2.8,Served,Petrol,5,Yes,2.8,,3,147.6,10.6,150.4
+Rickshaw,Petrol,10:18,138,5.5,Served,Petrol,6,Yes,5.5,,1,149.23,11.23,154.73
+Bike,Petrol,10:22,142,1.5,Served,Petrol,5,Yes,1.5,,3,150.4,8.4,151.9
+Car,Petrol,10:23,143,5.0,Served,Petrol,5,Yes,5.0,,2,150.94,7.94,155.94
+Car,Petrol,10:27,147,5.0,Served,Petrol,4,Yes,5.0,,3,151.9,4.9,156.9
+Rickshaw,Petrol,10:27,147,6.0,Served,Petrol,5,Yes,6.0,,1,154.73,7.73,160.73
+Bike,Petrol,10:28,148,4.0,Served,Petrol,5,Yes,4.0,,2,155.94,7.94,159.94
+Rickshaw,Petrol,10:28,148,13.5,Served,Petrol,6,Yes,13.5,,3,156.9,8.9,170.4
+Bike,Petrol,10:29,149,1.3,Served,Petrol,7,Yes,1.3,,2,159.94,10.94,161.24
+Bike,Petrol,10:30,150,2.5,Served,Petrol,7,Yes,2.5,,1,160.73,10.73,163.23
+Bike,Petrol,10:33,153,1.9,Served,Petrol,5,Yes,1.9,,2,161.24,8.24,163.14
+Car,Petrol,10:34,154,6.6,Served,Petrol,6,Yes,6.6,,2,163.14,9.14,169.74
+Car,Petrol,10:34,154,6.0,Served,Petrol,7,Yes,6.0,,1,163.23,9.23,169.23
+Bike,Petrol,10:40,160,0.5,Served,Petrol,4,Yes,0.5,,1,169.23,9.23,169.73
+Rickshaw,Petrol,10:41,161,5.5,Served,Petrol,4,Yes,5.5,,1,169.73,8.73,175.23
+Bike,Petrol,10:41,161,5.6,Served,Petrol,5,Yes,5.6,,2,169.74,8.74,175.34
+Bike,Petrol,10:45,165,3.0,Served,Petrol,3,Yes,3.0,,3,170.4,5.4,173.4
+Bike,Petrol,10:45,165,2.0,Served,Petrol,4,Yes,2.0,,3,173.4,8.4,175.4
+Bike,Petrol,10:46,166,3.0,Served,Petrol,5,Yes,3.0,,1,175.23,9.23,178.23
+Bike,Petrol,10:46,166,1.6,Served,Petrol,6,Yes,1.6,,2,175.34,9.34,176.94
+Bike,Petrol,10:46,166,2.0,Served,Petrol,7,Yes,2.0,,3,175.4,9.4,177.4
+Car,Petrol,10:50,170,3.5,Served,Petrol,5,Yes,3.5,,2,176.94,6.94,180.44
+Rickshaw,Petrol,10:51,171,5.5,Served,Petrol,5,Yes,5.5,,3,177.4,6.4,182.9
+Car,Petrol,10:51,171,4.9,Served,Petrol,6,Yes,4.9,,1,178.23,7.23,183.13
+Car,Petrol,10:51,171,6.5,Served,Petrol,7,Yes,6.5,,2,180.44,9.44,186.94
+Car,Petrol,10:52,172,7.5,Served,Petrol,8,Yes,7.5,,3,182.9,10.9,190.4
+Car,Petrol,10:52,172,4.0,Served,Petrol,9,Yes,4.0,,1,183.13,11.13,187.13
+Rickshaw,Petrol,10:52,172,5.5,Served,Petrol,10,Yes,5.5,,2,186.94,14.94,192.44
+Bike,Petrol,10:54,174,2.5,Served,Petrol,10,Yes,2.5,,1,187.13,13.13,189.63
+Bike,Petrol,10:55,175,2.5,Served,Petrol,11,Yes,2.5,,1,189.63,14.63,192.13
+Bike,Petrol,10:55,175,2.5,Served,Petrol,12,Yes,2.5,,3,190.4,15.4,192.9
+Rickshaw,Petrol,10:55,175,6.0,Served,Petrol,13,Yes,6.0,,1,192.13,17.13,198.13
+Bike,Petrol,10:56,176,2.5,Served,Petrol,11,Yes,2.5,,2,192.44,16.44,194.94
+Bike,Petrol,11:04,184,4.0,Served,Petrol,6,Yes,4.0,,3,192.9,8.9,196.9
+Rickshaw,Petrol,11:06,186,7.0,Served,Petrol,7,Yes,7.0,,2,194.94,8.94,201.94
+Bike,Petrol,11:11,191,3.0,Served,Petrol,4,Yes,3.0,,3,196.9,5.9,199.9
+Bike,Petrol,11:12,192,1.5,Served,Petrol,5,Yes,1.5,,1,198.13,6.13,199.63
+Rickshaw,Petrol,11:12,192,3.5,Served,Petrol,6,Yes,3.5,,1,199.63,7.63,203.13
+Bike,Petrol,11:12,192,3.5,Served,Petrol,7,Yes,3.5,,3,199.9,7.9,203.4
+Rickshaw,Petrol,11:13,193,3.9,Served,Petrol,5,Yes,3.9,,2,201.94,8.94,205.84
+Bike,Petrol,11:14,194,2.5,Served,Petrol,6,Yes,2.5,,1,203.13,9.13,205.63
+Car,Petrol,11:18,198,7.5,Served,Petrol,5,Yes,7.5,,3,203.4,5.4,210.9
+Bike,Petrol,11:19,199,2.5,Served,Petrol,5,Yes,2.5,,1,205.63,6.63,208.13
+Bike,Petrol,11:20,200,1.0,Served,Petrol,4,Yes,1.0,,2,205.84,5.84,206.84
+Car,Petrol,11:20,200,,Left - Long Queue,Petrol,5,Yes,,,,,,
+Rickshaw,Petrol,11:20,200,5.1,Served,Petrol,5,Yes,5.1,,2,206.84,6.84,211.94
+Car,Petrol,11:21,201,6.4,Served,Petrol,6,Yes,6.4,,1,208.13,7.13,214.53
+Bike,Petrol,11:21,201,2.2,Served,Petrol,7,Yes,2.2,,3,210.9,9.9,213.1
+Car,High Octane,11:24,204,5.1,Served,High Octane,0,No,5.1,,1,204,0,209.1
+Rickshaw,Petrol,11:27,207,5.0,Served,Petrol,2,Yes,5.0,,2,211.94,4.94,216.94
+Bike,Petrol,11:27,207,2.0,Served,Petrol,3,Yes,2.0,,3,213.1,6.1,215.1
+Car,Petrol,11:28,208,6.7,Served,Petrol,4,Yes,6.7,,1,214.53,6.53,221.23
+Car,Petrol,11:28,208,5.0,Served,Petrol,5,Yes,5.0,,3,215.1,7.1,220.1
+Car,High Octane,11:30,210,5.5,Served,High Octane,0,No,5.5,,1,210,0,215.5
+Bike,Petrol,11:32,212,0.6,Served,Petrol,3,Yes,0.6,,2,216.94,4.94,217.54
+Bike,Petrol,11:32,212,1.5,Served,Petrol,4,Yes,1.5,,2,217.54,5.54,219.04
+Rickshaw,Petrol,11:33,213,4.0,Served,Petrol,5,Yes,4.0,,2,219.04,6.04,223.04
+Rickshaw,Petrol,11:35,215,6.0,Served,Petrol,4,Yes,6.0,,3,220.1,5.1,226.1
+Car,Petrol,11:36,216,3.8,Served,Petrol,4,Yes,3.8,,1,221.23,5.23,225.03
+Car,Petrol,11:36,216,5.1,Served,Petrol,5,Yes,5.1,,2,223.04,7.04,228.14
+Car,Petrol,11:36,216,7.3,Served,Petrol,6,Yes,7.3,,1,225.03,9.03,232.33
+Car,Petrol,11:36,216,,Left - Long Queue,Petrol,7,Yes,,,,,,
+Rickshaw,Petrol,11:38,218,7.2,Served,Petrol,5,Yes,7.2,,3,226.1,8.1,233.3
+Car,Petrol,11:39,219,3.5,Served,Petrol,6,Yes,3.5,,2,228.14,9.14,231.64
+Bike,Petrol,11:39,219,,Left - Long Queue,Petrol,7,Yes,,,,,,
+Bike,Petrol,11:40,220,2.5,Served,Petrol,6,Yes,2.5,,2,231.64,11.64,234.14
+Rickshaw,Petrol,11:40,220,3.5,Served,Petrol,7,Yes,3.5,,1,232.33,12.33,235.83
+Bike,Petrol,11:45,225,1.5,Served,Petrol,5,Yes,1.5,,3,233.3,8.3,234.8
+Rickshaw,Petrol,11:45,225,10.5,Served,Petrol,6,Yes,10.5,,2,234.14,9.14,244.64
+Car,High Octane,11:46,226,6.1,Served,High Octane,0,No,6.1,,1,226,0,232.1
+Car,Petrol,11:46,226,5.5,Served,Petrol,6,Yes,5.5,,3,234.8,8.8,240.3
+Car,High Octane,11:49,229,7.7,Served,High Octane,0,Yes,7.7,,1,232.1,3.1,239.8
+Bike,Petrol,11:51,231,4.0,Served,Petrol,5,Yes,4.0,,1,235.83,4.83,239.83
+Bike,Petrol,11:51,231,3.3,Served,Petrol,6,Yes,3.3,,1,239.83,8.83,243.13
+Car,Petrol,11:51,231,4.5,Served,Petrol,7,Yes,4.5,,3,240.3,9.3,244.8
+Car,Petrol,11:51,231,5.5,Served,Petrol,8,Yes,5.5,,1,243.13,12.13,248.63
+Car,Petrol,11:52,232,,Left - Long Queue,Petrol,8,Yes,,,,,,
+Bike,Petrol,11:53,233,2.0,Served,Petrol,7,Yes,2.0,,2,244.64,11.64,246.64
+Car,Petrol,11:54,234,7.5,Served,Petrol,7,Yes,7.5,,3,244.8,10.8,252.3
+Rickshaw,Petrol,11:54,234,6.5,Served,Petrol,8,Yes,6.5,,2,246.64,12.64,253.14
+Car,High Octane,11:55,235,15.0,Served,High Octane,0,Yes,15.0,,1,239.8,4.8,254.8
+Car,Petrol,11:56,236,2.5,Served,Petrol,6,Yes,2.5,,1,248.63,12.63,251.13
+Car,Petrol,11:56,236,,Left - Long Queue,Petrol,7,Yes,,,,,,
+Bike,Petrol,11:59,239,1.5,Served,Petrol,7,Yes,1.5,,1,251.13,12.13,252.63
+Rickshaw,Petrol,12:03,243,5.2,Served,Petrol,6,Yes,5.2,,3,252.3,9.3,257.5
+Car,High Octane,12:08,248,5.2,Served,High Octane,0,Yes,5.2,,1,254.8,6.8,260.0
+Bike,Petrol,12:10,250,2.7,Served,Petrol,2,Yes,2.7,,1,252.63,2.63,255.33
+Rickshaw,Petrol,12:11,251,5.5,Served,Petrol,3,Yes,5.5,,2,253.14,2.14,258.64
+Car,Petrol,12:17,257,5.7,Served,Petrol,0,No,5.7,,1,257,0,262.7
+Bike,Petrol,12:18,258,1.7,Served,Petrol,0,No,1.7,,3,258,0,259.7
+Car,High Octane,12:24,264,5.5,Served,High Octane,0,No,5.5,,1,264,0,269.5
+Car,Petrol,12:28,268,7.8,Served,Petrol,0,No,7.8,,2,268,0,275.8
+Car,Petrol,12:29,269,6.0,Served,Petrol,0,No,6.0,,3,269,0,275.0
+Car,High Octane,12:30,270,7.5,Served,High Octane,0,No,7.5,,1,270,0,277.5
+Rickshaw,Petrol,12:32,272,4.7,Served,Petrol,0,No,4.7,,1,272,0,276.7
+Rickshaw,Petrol,12:33,273,4.6,Served,Petrol,0,Yes,4.6,,3,275.0,2.0,279.6
+Car,High Octane,12:34,274,5.8,Served,High Octane,0,Yes,5.8,,1,277.5,3.5,283.3
+Bike,Petrol,12:34,274,5.0,Served,Petrol,1,Yes,5.0,,2,275.8,1.8,280.8
+Rickshaw,Petrol,12:36,276,5.0,Served,Petrol,0,Yes,5.0,,1,276.7,0.7,281.7
+Bike,Petrol,12:38,278,4.1,Served,Petrol,0,Yes,4.1,,3,279.6,1.6,283.7
+Car,Petrol,12:41,281,8.0,Served,Petrol,0,No,8.0,,2,281,0,289.0
+Car,Petrol,12:41,281,6.0,Served,Petrol,0,Yes,6.0,,1,281.7,0.7,287.7
+Car,Petrol,12:42,282,5.6,Served,Petrol,0,Yes,5.6,,3,283.7,1.7,289.3
+Car,Petrol,12:45,285,4.5,Served,Petrol,0,Yes,4.5,,1,287.7,2.7,292.2
+Rickshaw,Petrol,12:45,285,6.4,Served,Petrol,1,Yes,6.4,,2,289.0,4.0,295.4
+Car,Petrol,12:46,286,6.9,Served,Petrol,2,Yes,6.9,,3,289.3,3.3,296.2
+Rickshaw,Petrol,12:50,290,9.8,Served,Petrol,0,Yes,9.8,,1,292.2,2.2,302.0
+Bike,Petrol,12:53,293,1.9,Served,Petrol,0,Yes,1.9,,2,295.4,2.4,297.3
+Rickshaw,Petrol,12:56,296,5.7,Served,Petrol,0,Yes,5.7,,3,296.2,0.2,301.9
+Car,High Octane,12:56,296,4.6,Served,High Octane,0,No,4.6,,1,296,0,300.6
+Rickshaw,Petrol,12:56,296,6.3,Served,Petrol,1,Yes,6.3,,2,297.3,1.3,303.6
+Rickshaw,Petrol,12:56,296,,Left - Long Queue,Petrol,2,Yes,,,,,,
+Bike,Petrol,12:59,299,1.3,Served,Petrol,0,Yes,1.3,,3,301.9,2.9,303.2
+Car,High Octane,13:30,330,8.1,Served,High Octane,0,No,8.1,,1,330,0,338.1
+Car,Petrol,13:33,333,8.5,Served,Petrol,0,No,8.5,,1,333,0,341.5
+Bike,Petrol,13:34,334,0.5,Served,Petrol,0,No,0.5,,3,334,0,334.5
+Car,Petrol,13:35,335,7.0,Served,Petrol,0,No,7.0,,2,335,0,342.0
+Rickshaw,Petrol,13:37,337,8.1,Served,Petrol,0,No,8.1,,3,337,0,345.1
+Bike,Petrol,13:37,337,4.0,Served,Petrol,0,Yes,4.0,,1,341.5,4.5,345.5
+Car,Petrol,13:38,338,6.8,Served,Petrol,1,Yes,6.8,,2,342.0,4.0,348.8
+Car,Petrol,13:42,342,8.5,Served,Petrol,0,Yes,8.5,,3,345.1,3.1,353.6
+Bike,Petrol,13:42,342,3.0,Served,Petrol,1,Yes,3.0,,1,345.5,3.5,348.5
+Bike,Petrol,13:52,352,2.8,Served,Petrol,0,No,2.8,,1,352,0,354.8
+Car,High Octane,13:53,353,5.0,Served,High Octane,0,No,5.0,,1,353,0,358.0
+Car,Petrol,13:53,353,6.2,Served,Petrol,0,No,6.2,,2,353,0,359.2
+Car,Petrol,13:54,354,5.0,Served,Petrol,0,No,5.0,,3,354,0,359.0
+Bike,Petrol,13:55,355,1.8,Served,Petrol,0,No,1.8,,1,355,0,356.8
+Car,Petrol,13:57,357,8.0,Served,Petrol,0,No,8.0,,1,357,0,365.0
+Rickshaw,Petrol,14:11,371,5.0,Served,Petrol,0,No,5.0,,3,371,0,376.0
+Rickshaw,Petrol,14:13,373,4.0,Served,Petrol,0,No,4.0,,2,373,0,377.0
+Bike,Petrol,14:14,374,2.9,Served,Petrol,0,No,2.9,,1,374,0,376.9
+Bike,Petrol,14:14,374,2.7,Served,Petrol,0,Yes,2.7,,3,376.0,2.0,378.7
+Car,Petrol,14:16,376,3.0,Served,Petrol,0,Yes,3.0,,1,376.9,0.9,379.9
+Rickshaw,Petrol,14:17,377,6.5,Served,Petrol,0,No,6.5,,2,377,0,383.5
+Rickshaw,Petrol,14:17,377,5.0,Served,Petrol,0,Yes,5.0,,3,378.7,1.7,383.7
+Rickshaw,Petrol,14:18,378,3.3,Served,Petrol,1,Yes,3.3,,1,379.9,1.9,383.2
+Car,Petrol,14:19,379,4.5,Served,Petrol,1,Yes,4.5,,1,383.2,4.2,387.7
+Bike,Petrol,14:19,379,1.0,Served,Petrol,2,Yes,1.0,,2,383.5,4.5,384.5
+Rickshaw,Petrol,14:22,382,6.5,Served,Petrol,2,Yes,6.5,,3,383.7,1.7,390.2
+Car,Petrol,14:22,382,4.0,Served,Petrol,3,Yes,4.0,,2,384.5,2.5,388.5
+Rickshaw,Petrol,14:26,386,6.0,Served,Petrol,0,Yes,6.0,,1,387.7,1.7,393.7
+Car,Petrol,14:27,387,5.1,Served,Petrol,1,Yes,5.1,,2,388.5,1.5,393.6
+Bike,Petrol,14:30,390,2.4,Served,Petrol,0,Yes,2.4,,3,390.2,0.2,392.6
+Car,Petrol,14:30,390,4.9,Served,Petrol,1,Yes,4.9,,3,392.6,2.6,397.5
+Rickshaw,Petrol,14:33,393,6.3,Served,Petrol,0,Yes,6.3,,2,393.6,0.6,399.9
+Bike,Petrol,14:36,396,1.7,Served,Petrol,0,No,1.7,,1,396,0,397.7
+Bike,Petrol,14:37,397,2.5,Served,Petrol,0,Yes,2.5,,3,397.5,0.5,400.0
+Car,High Octane,14:38,398,6.6,Served,High Octane,0,No,6.6,,1,398,0,404.6
+Car,High Octane,14:38,398,5.9,Served,High Octane,0,Yes,5.9,,1,404.6,6.6,410.5
+Car,Petrol,14:40,400,6.0,Served,Petrol,0,No,6.0,,1,400,0,406.0
+Car,Petrol,14:41,401,5.0,Served,Petrol,0,No,5.0,,2,401,0,406.0
+Car,Petrol,14:44,404,4.5,Served,Petrol,0,No,4.5,,3,404,0,408.5
+Bike,Petrol,14:45,405,3.5,Served,Petrol,0,Yes,3.5,,1,406.0,1.0,409.5
+Rickshaw,Petrol,14:46,406,5.0,Served,Petrol,0,No,5.0,,2,406,0,411.0
+Bike,Petrol,14:49,409,3.5,Served,Petrol,0,No,3.5,,3,409,0,412.5
+Bike,Petrol,14:54,414,0.5,Served,Petrol,0,No,0.5,,1,414,0,414.5
+Car,Petrol,14:57,417,3.8,Served,Petrol,0,No,3.8,,2,417,0,420.8
+Rickshaw,Petrol,14:59,419,10.1,Served,Petrol,0,No,10.1,,3,419,0,429.1
+Rickshaw,Petrol,15:00,420,4.2,Served,Petrol,0,No,4.2,,1,420,0,424.2
+Car,High Octane,15:00,420,7.5,Served,High Octane,0,No,7.5,,1,420,0,427.5
+Car,High Octane,15:03,423,6.4,Served,High Octane,0,Yes,6.4,,1,427.5,4.5,433.9
+Rickshaw,Petrol,15:03,423,3.7,Served,Petrol,0,No,3.7,,2,423,0,426.7
+Rickshaw,Petrol,15:04,424,6.0,Served,Petrol,0,Yes,6.0,,1,424.2,0.2,430.2
+Car,Petrol,15:06,426,5.5,Served,Petrol,0,Yes,5.5,,2,426.7,0.7,432.2
+Car,Petrol,15:09,429,3.5,Served,Petrol,0,Yes,3.5,,3,429.1,0.1,432.6
+Bike,Petrol,15:09,429,2.7,Served,Petrol,1,Yes,2.7,,1,430.2,1.2,432.9
+Bike,Petrol,15:10,430,0.5,Served,Petrol,1,Yes,0.5,,2,432.2,2.2,432.7
+Bike,Petrol,15:12,432,2.5,Served,Petrol,1,Yes,2.5,,3,432.6,0.6,435.1
+Car,Petrol,15:13,433,5.6,Served,Petrol,0,No,5.6,,2,433,0,438.6
+Bike,Petrol,15:13,433,2.3,Served,Petrol,0,No,2.3,,1,433,0,435.3
+Car,Petrol,15:14,434,4.4,Served,Petrol,0,Yes,4.4,,3,435.1,1.1,439.5
+Rickshaw,Petrol,15:14,434,5.7,Served,Petrol,1,Yes,5.7,,1,435.3,1.3,441.0
+Car,Petrol,15:15,435,6.5,Served,Petrol,2,Yes,6.5,,2,438.6,3.6,445.1
+Bike,Petrol,15:15,435,3.0,Served,Petrol,3,Yes,3.0,,3,439.5,4.5,442.5
+Car,Petrol,15:17,437,5.5,Served,Petrol,2,Yes,5.5,,1,441.0,4.0,446.5
+Car,Petrol,15:18,438,5.0,Served,Petrol,3,Yes,5.0,,3,442.5,4.5,447.5
+Car,Petrol,15:18,438,5.4,Served,Petrol,4,Yes,5.4,,2,445.1,7.1,450.5
+Bike,Petrol,15:20,440,3.0,Served,Petrol,3,Yes,3.0,,1,446.5,6.5,449.5
+Bike,Petrol,15:21,441,3.5,Served,Petrol,3,Yes,3.5,,3,447.5,6.5,451.0
+Bike,Petrol,15:21,441,1.6,Served,Petrol,4,Yes,1.6,,1,449.5,8.5,451.1
+Bike,Petrol,15:22,442,1.8,Served,Petrol,5,Yes,1.8,,2,450.5,8.5,452.3
+Car,Petrol,15:24,444,6.7,Served,Petrol,5,Yes,6.7,,3,451.0,7.0,457.7
+Car,Petrol,15:24,444,6.7,Served,Petrol,6,Yes,6.7,,1,451.1,7.1,457.8
+Bike,Petrol,15:24,444,3.3,Served,Petrol,7,Yes,3.3,,2,452.3,8.3,455.6
+Car,High Octane,15:27,447,4.5,Served,High Octane,0,No,4.5,,1,447,0,451.5
