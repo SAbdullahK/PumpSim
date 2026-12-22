@@ -3,6 +3,8 @@ import {
   Bar, BarChart, CartesianGrid, Cell, Legend, Line, LineChart, ReferenceLine,
   ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts'
+import QueueModels from './QueueModels.jsx'
+import PumpUsage from './PumpUsage.jsx'
 import Forecourt from './Forecourt.jsx'
 import { SettingsPanel } from './inputs.jsx'
 import TestsPage from './TestsPage.jsx'
@@ -367,12 +369,14 @@ function pathToRoute(path) {
   if (path === '/tests') return 'tests'
   if (path === '/compare') return 'compare'
   if (path === '/insights') return 'insights'
+  if (path === '/queue-models') return 'queue'
   return 'sim'
 }
 function routeToPath(r) {
   if (r === 'tests') return '/tests'
   if (r === 'compare') return '/compare'
   if (r === 'insights') return '/insights'
+  if (r === 'queue') return '/queue-models'
   return '/'
 }
 
@@ -412,8 +416,10 @@ export default function App() {
       const res = await fetch('/api/simulate', {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cfg),
       })
-      const data = await res.json().catch(() => ({}))
-      if (!res.ok) throw new Error(data.error || `The simulator returned an error (${res.status}).`)
+      const data = await res.json().catch(() => null)
+      if (!res.ok || !data?.petrol || !data?.highOctane) {
+        throw new Error(data?.error || `The simulator returned an error (${res.status}).`)
+      }
       setResult({ ...data, runMinutes: cfg.runMinutes, cfg })
       setPlaying(false); go(0)
       fetch('/api/validation', {
@@ -470,6 +476,8 @@ export default function App() {
               ? 'Chi-Square and Kolmogorov-Smirnov goodness-of-fit tests on the station log (Exponential vs Gamma, Normal, Uniform).'
               : route === 'compare'
                 ? 'Compare pump counts, M/M/c vs G/G/c assumptions, and optimize daily net profit.'
+                : route === 'queue'
+                ? 'Closed-form M/M/c, M/G/c and G/G/c results for any arrival and service distribution.'
                 : route === 'insights'
                   ? 'Grounded AI summary combining your simulation, goodness-of-fit tests, validation, and scenario lab.'
                   : result
@@ -482,6 +490,7 @@ export default function App() {
             <a href="/" className={route === 'sim' ? 'on' : ''} onClick={(e) => { e.preventDefault(); navigate('sim') }}>Simulator</a>
             <a href="/compare" className={route === 'compare' ? 'on' : ''} onClick={(e) => { e.preventDefault(); navigate('compare') }}>Compare</a>
             <a href="/tests" className={route === 'tests' ? 'on' : ''} onClick={(e) => { e.preventDefault(); navigate('tests') }}>Tests</a>
+            <a href="/queue-models" className={route === 'queue' ? 'on' : ''} onClick={(e) => { e.preventDefault(); navigate('queue') }}>Queue models</a>
             <a href="/insights" className={route === 'insights' ? 'on' : ''} onClick={(e) => { e.preventDefault(); navigate('insights') }}>AI Summary</a>
           </nav>
           {route === 'sim' && model && <span className="badge" title="Arrivals, service times, number of pumps">{model}</span>}
@@ -502,7 +511,9 @@ export default function App() {
         />
       ) : route === 'compare' ? (
         <ComparePage baseConfig={config} onComparisonChange={setLastComparison} />
-      ) : route === 'insights' ? (
+      ) : route === 'queue' ? (
+        <QueueModels onSimulate={applyFittedToSimulator} />
+      ): route === 'insights' ? (
         <InsightsPage
           lastSimResult={result}
           lastGoF={lastGoF}
@@ -542,6 +553,7 @@ export default function App() {
           <ServedChart vehicles={vehicles} t={pb.t} maxT={result.runMinutes} />
         </div>
         <Summary result={result} />
+        <PumpUsage result={result} />
         <TheoryAndValidationPanel result={result} validation={validation} />
         <LogPanel vehicles={vehicles} t={pb.t} />
       </>)}

@@ -32,6 +32,10 @@ public sealed class SimConfig
         ["Bike"] = 0.391, ["Car"] = 0.371, ["Rickshaw"] = 0.237
     };
 
+    public string PumpSelection { get; init; } = "priority";   // "priority" or "random"
+    public int TopPetrolPump { get; init; } = 1;               // 1-based; used when PumpSelection is "priority"
+    public int TopOctanePump { get; init; } = 1;
+
     public double HighOctaneShareOfCars { get; init; } = 0.198;
 
     /// <summary>Optional time-of-day arrival multipliers (e.g., rush hour = 1.5, break = 0). Null = flat rate.</summary>
@@ -50,6 +54,7 @@ public sealed class SimConfig
     {
         if (PetrolPumps is < 1 or > 50) throw new ArgumentException("PetrolPumps must be 1-50.");
         if (OctanePumps is < 1 or > 50) throw new ArgumentException("OctanePumps must be 1-50.");
+        if (PumpSelection is not ("priority" or "random")) throw new ArgumentException("PumpSelection must be 'priority' or 'random'.");
         if (RunMinutes is <= 0 or > 100_000) throw new ArgumentException("RunMinutes must be 0-100000.");
         if (Replications is < 1 or > 500) throw new ArgumentException("Replications must be 1-500.");
         if (BalkLimit < 0) throw new ArgumentException("BalkLimit must be >= 0.");

@@ -128,9 +128,18 @@ public static class Simulator
         events.Enqueue(new Ev(EvType.Arrival), SampleNextArrival(0));
         if (recordDetail) events.Enqueue(new Ev(EvType.Sample), 0);
 
+        int ChoosePump(Pool pool)
+        {
+            var free = new List<int>();
+            for (int i = 0; i < pool.PumpBusy.Length; i++) if (!pool.PumpBusy[i]) free.Add(i);
+            if (cfg.PumpSelection == "random") return free[rng.Next(free.Count)];
+            int top = Math.Clamp((ReferenceEquals(pool, octane) ? cfg.TopOctanePump : cfg.TopPetrolPump) - 1, 0, pool.PumpBusy.Length - 1);
+            return free.Contains(top) ? top : free[0];     // top pump first, then the lowest-numbered free pump
+        }
+
         void StartService(Pool pool, Customer c, double t)
         {
-            int pump = Array.IndexOf(pool.PumpBusy, false);   // lowest-numbered free pump
+            int pump = ChoosePump(pool);
             pool.PumpBusy[pump] = true;
             pool.Busy++;
             pool.Started++;

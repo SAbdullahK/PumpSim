@@ -28,28 +28,47 @@ public sealed record SummarizeResponse(
 /// </summary>
 public static class AiSummarizer
 {
-    private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(25) };
+        private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(45) };
 
     public static async Task<SummarizeResponse> SummarizeAsync(SummarizeRequest req, CancellationToken ct)
     {
         string prompt = BuildPrompt(req);
 
-        string? geminiKey = Environment.GetEnvironmentVariable("GEMINI_API_KEY");
+        string? geminiKey = Environment.GetEnvironmentVariable("GEMINI_API_KEY")?.Trim();
         if (!string.IsNullOrWhiteSpace(geminiKey))
         {
-            string model = Environment.GetEnvironmentVariable("AI_MODEL") ?? "gemini-2.5-flash";
-            try
+            string primary = (Environment.GetEnvironmentVariable("AI_MODEL") ?? "gemini-3-flash-preview").Trim();
+            string[] candidates = new[]
             {
-                string text = await CallGeminiAsync(geminiKey, model, prompt, ct);
-                return ParseOrWrapLlm("gemini", model, text, prompt);
-            }
-            catch (Exception ex)
+                primary,
+                "gemini-3-flash-preview",
+                "gemini-3-pro-preview",
+                "gemini-3.1-flash-lite"
+            }.Distinct().ToArray();
+
+            Exception? lastEx = null;
+            foreach (var model in candidates)
             {
-                var fallback = BuildLocalSummary(req, prompt);
-                fallback.Warnings.Add($"Gemini API call failed ({ex.Message}); showing local analytical summary instead.");
-                return fallback;
+                try
+                {
+                    using var perModelCts = CancellationTokenSource.CreateLinkedTokenSource(ct);
+                    perModelCts.CancelAfter(TimeSpan.FromSeconds(20));
+                    string text = await CallGeminiAsync(geminiKey, model, prompt, perModelCts.Token);
+                    return ParseOrWrapLlm("gemini", model, text, prompt);
+                }
+                catch (Exception ex)
+                {
+                    lastEx = ex;
+                    Console.WriteLine($"[ai] {model} failed ({ex.Message}), trying next...");
+                }
             }
+
+            var fallback = BuildLocalSummary(req, prompt);
+            fallback.Warnings.Add($"All Gemini models unavailable ({lastEx?.Message}); showing local analytical summary instead.");
+            return fallback;
         }
+
+
 
         string? openaiKey = Environment.GetEnvironmentVariable("OPENAI_API_KEY");
         string? baseUrl = Environment.GetEnvironmentVariable("OPENAI_BASE_URL");
@@ -113,18 +132,26 @@ public static class AiSummarizer
         return raw.Length > 12000 ? raw[..12000] + "... (truncated)" : raw;
     }
 
-    private static async Task<string> CallGeminiAsync(string apiKey, string model, string prompt, CancellationToken ct)
+        private static async Task<string> CallGeminiAsync(string apiKey, string model, string prompt, CancellationToken ct)
     {
-        string url = $"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={apiKey}";
+            string url = $"https://generativelanguage.googleapis.com/v1beta/models/{Uri.EscapeDataString(model)}:generateContent?key={Uri.EscapeDataString(apiKey)}";
         var body = new
         {
             contents = new[] { new { parts = new[] { new { text = prompt } } } },
-            generationConfig = new { temperature = 0.2, responseMimeType = "application/json" }
+            generationConfig = new
+            {
+                temperature = 0.2,
+                responseMimeType = "application/json",
+                thinkingConfig = new { thinkingBudget = 0 }
+            }
         };
         using var resp = await Http.PostAsync(url,
             new StringContent(JsonSerializer.Serialize(body), Encoding.UTF8, "application/json"), ct);
-        resp.EnsureSuccessStatusCode();
-        using var doc = JsonDocument.Parse(await resp.Content.ReadAsStringAsync(ct));
+        string rawResp = await resp.Content.ReadAsStringAsync(ct);
+        if (!resp.IsSuccessStatusCode)
+            throw new HttpRequestException($"{(int)resp.StatusCode} {resp.ReasonPhrase}: {rawResp}");
+        using var doc = JsonDocument.Parse(rawResp);
+
         return doc.RootElement
             .GetProperty("candidates")[0]
             .GetProperty("content")
@@ -132,6 +159,8 @@ public static class AiSummarizer
             .GetProperty("text")
             .GetString() ?? "";
     }
+
+
 
     private static async Task<string> CallOpenAiCompatibleAsync(
         string endpoint, string? apiKey, string model, string prompt, CancellationToken ct)

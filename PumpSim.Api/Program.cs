@@ -1,5 +1,34 @@
 using PumpSim.Engine;
 
+var envFile = new[]
+{
+    Path.Combine(Directory.GetCurrentDirectory(), ".env"),
+    Path.Combine(Directory.GetCurrentDirectory(), "PumpSim.Api", ".env"),
+    Path.Combine(AppContext.BaseDirectory, ".env")
+}.FirstOrDefault(File.Exists);
+
+if (envFile != null)
+{
+    foreach (var raw in File.ReadAllLines(envFile))
+    {
+        var line = raw.Trim();
+        if (string.IsNullOrEmpty(line) || line.StartsWith('#')) continue;
+        if (line.StartsWith("export ")) line = line[7..].Trim();
+        var parts = line.Split('=', 2);
+        if (parts.Length != 2) continue;
+
+        string key = parts[0].Trim();
+        string val = parts[1].Trim().Trim('"', '\'');
+        if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable(key)))
+            Environment.SetEnvironmentVariable(key, val);
+    }
+    Console.WriteLine($"[env] Loaded {envFile} (GEMINI_API_KEY set: {!string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("GEMINI_API_KEY"))})");
+}
+else
+{
+    Console.WriteLine($"[env] No .env found (CWD: {Directory.GetCurrentDirectory()})");
+}
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Dev only: lets the React dev server (Vite, port 5173) call this API.
@@ -71,7 +100,15 @@ app.MapPost("/api/summarize", async (SummarizeRequest req, CancellationToken ct)
     catch (ArgumentException ex) { return Results.BadRequest(new { error = ex.Message }); }
 });
 
+app.MapPost("/api/queue-models", (QueueRequest req) =>
+{
+    try { return Results.Ok(QueueModels.Run(req)); }
+    catch (ArgumentException e) { return Results.BadRequest(new { error = e.Message }); }
+});
+
 // SPA fallback so refreshing /tests, /compare, or /insights serves the React app.
 app.MapFallbackToFile("index.html");
+
+
 
 app.Run();

@@ -307,3 +307,9 @@ tr.selected-row td { background: var(--surface-2); border-bottom-color: var(--pe
   body { background: #fff; color: #000; }
   .panel { break-inside: avoid; border-color: #ccc; }
 }
+
+
+.check { display: grid; gap: 16px; }
+.grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 10px; }
+.dist-row { align-items: start; }
+.check .panel h2 { margin-bottom: 4px; }
